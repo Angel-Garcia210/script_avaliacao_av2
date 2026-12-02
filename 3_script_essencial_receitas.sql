@@ -371,3 +371,11 @@
     ON tabela_1.id = tabela_2.fk
     WHERE
     ORDER BY
+
+
+SELECT nome,
+ categoria,
+ unidade_medida_padrao
+FROM ingrediente
+WHERE categoria = 'Hortifruti'
+ORDER BY nome ASC;
