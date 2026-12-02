@@ -379,3 +379,18 @@ SELECT nome,
 FROM ingrediente
 WHERE categoria = 'Hortifruti'
 ORDER BY nome ASC;
+
+
+SELECT
+    r.titulo,
+    r.tempo_preparo_minutos,
+    u.nome AS nome_chef
+FROM
+    receita r
+INNER JOIN
+    usuario u
+ON r.fk_usuario = u.id_usuario
+WHERE
+    r.eh_exclusiva_premium = TRUE
+ORDER BY
+    r.tempo_preparo_minutos DESC;
