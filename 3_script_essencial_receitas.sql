@@ -360,3 +360,5 @@ SELECT * FROM pedido;
 
 -- 10. Testar tabela item_pedido
 SELECT * FROM item_pedido;
+
+SELECT
