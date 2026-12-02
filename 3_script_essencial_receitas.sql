@@ -362,3 +362,12 @@ SELECT * FROM pedido;
 SELECT * FROM item_pedido;
 
 SELECT
+     campo_1
+     campo_2
+FROM
+     tabela_1
+INNER JOIN 
+     tabela_2
+ON tabela_1.id = tabela_2.fk
+WHERE
+ORDER BY
