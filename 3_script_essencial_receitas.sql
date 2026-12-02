@@ -394,3 +394,26 @@ WHERE
     r.eh_exclusiva_premium = TRUE
 ORDER BY
     r.tempo_preparo_minutos DESC;
+
+
+SELECT
+    p.id_pedido,
+    u.nome AS nome_cliente,
+    i.nome AS nome_ingrediente,
+    ip.quantidade,
+    ip.preco_unitario
+FROM
+  item_pedido ip
+INNER JOIN
+  pedido p
+ON ip.fk_pedido = p.id_pedido
+INNER JOIN
+  usuario u
+ON p.fk_usuario_cliente = u.id_usuario
+INNER JOIN
+  ingrediente i
+ON ip.fk_ingrediente = i.id_ingrediente
+WHERE
+  ip.foi_substituido = true
+ORDER BY
+  p.id_pedido ASC;
